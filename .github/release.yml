@@ -1,0 +1,29 @@
+changelog:
+  exclude:
+    labels:
+      - skip-changelog
+    authors:
+      - dependabot
+      - github-actions
+
+  categories:
+    - title: Features
+      labels:
+        - feat
+    - title: Fixes
+      labels:
+        - fix
+    - title: Performance
+      labels:
+        - perf
+    - title: Maintenance
+      labels:
+        - refactor
+        - chore
+        - build
+        - ci
+        - docs
+        - test
+    - title: Other
+      labels:
+        - "*"

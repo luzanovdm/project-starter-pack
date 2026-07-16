@@ -1,0 +1,2 @@
+This marker allows unresolved project placeholders and missing project checks.
+Run scripts/bootstrap.sh after creating a repository from the template.

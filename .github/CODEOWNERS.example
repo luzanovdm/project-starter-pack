@@ -1,0 +1,7 @@
+# Copy this file to .github/CODEOWNERS during bootstrap.
+
+* @YOUR_GITHUB_LOGIN
+
+# Add narrower owners below when modules have clear maintainers.
+# /docs/ @YOUR_GITHUB_LOGIN
+# /.github/ @YOUR_GITHUB_LOGIN
