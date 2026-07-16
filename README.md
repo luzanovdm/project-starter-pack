@@ -15,7 +15,7 @@ choose a framework for you.
   shell scripts, and leaked secrets
 - local hooks that block real environment files and direct pushes to the default
   branch
-- pull request and issue templates
+- pull request and issue templates with conventional title labels
 - dependency and release policies that can be adapted without rewriting the
   repository
 
